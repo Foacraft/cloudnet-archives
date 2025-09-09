@@ -129,10 +129,5 @@ A: All file types are supported through Glob pattern matching.
 
 ## Version Requirements
 
-- **CloudNet**: 4.0.0-RC14+
-- **Java**: 21+
-- **Author**: Score2
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+- **CloudNet**: 4.0.0-RC12+
+- **Java**: 24+
