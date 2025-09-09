@@ -1,0 +1,17 @@
+# from temp service (glob mode supported)
+includes-files:
+  - '**/*.log'
+  - '**/logs/*.log'
+  - '**/logs/*.gz'
+  - '**/crash-reports/*.txt'
+  # bungeecord
+  - '**/proxy.log*'
+
+archive-directory: 'local/archives'
+# cloudnet placeholders provides supported
+archive-format: '%time%--%node%--%name%--%unique_id%'
+
+# time format using Java DateTimeFormatter patterns
+time-format: 'yyMMdd-HHmmss'
+
+archive-message: 'CloudService [uniqueId=%unique_id% task=%task% name=%name%] was archived at %path%.'
